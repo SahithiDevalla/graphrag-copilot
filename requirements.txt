@@ -1,0 +1,7 @@
+neo4j
+litellm
+python-dotenv
+sentence-transformers
+streamlit
+pandas
+ragas›

@@ -1,0 +1,18 @@
+procedure,machine,step_num,step_text,tool,part,spec
+Change CNC Tool,CNC-01,1,Lockout machine and apply tag,lockout_kit,,
+Change CNC Tool,CNC-01,2,Remove old tool holder with hex key,hex_key,tool_holder,
+Change CNC Tool,CNC-01,3,Clean spindle taper with lint-free cloth,cloth,spindle,
+Change CNC Tool,CNC-01,4,Insert new tool holder,torque_wrench,tool_holder,45 Nm
+Change CNC Tool,CNC-01,5,Verify runout with dial indicator,dial_indicator,tool_holder,0.05 mm
+Calibrate Press,Press-03,1,Lockout machine and verify pressure zero,lockout_kit,pressure_gauge,0 bar
+Calibrate Press,Press-03,2,Attach calibration adapter,wrench,adapter,
+Calibrate Press,Press-03,3,Set reference pressure,wrench,pressure_gauge,10 bar
+Calibrate Press,Press-03,4,Verify gauge reading,wrench,pressure_gauge,10 bar
+Replace Hydraulic Hose,Press-03,1,Drain hydraulic fluid,drain_pan,hose,
+Replace Hydraulic Hose,Press-03,2,Disconnect old hose,wrench,hose,
+Replace Hydraulic Hose,Press-03,3,Install new hose,torque_wrench,hose,25 Nm
+Replace Hydraulic Hose,Press-03,4,Refill and bleed system,funnel,hose,
+Safety Check All Machines,CNC-01,1,Check emergency stop button,,e_stop_button,
+Safety Check All Machines,CNC-01,2,Verify guard interlock,hex_key,guard_interlock,
+Safety Check All Machines,Press-03,1,Check emergency stop button,,e_stop_button,
+Safety Check All Machines,Press-03,2,Verify pressure relief valve,wrench,relief_valve,10 bar

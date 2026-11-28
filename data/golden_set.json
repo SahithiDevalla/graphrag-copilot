@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What torque does the hydraulic hose need?",
+    "ground_truth": "25 Nm"
+  },
+  {
+    "question": "How do I change a CNC tool?",
+    "ground_truth": "Lockout the machine, remove the old tool holder with a hex key, clean the spindle taper, insert the new tool holder and torque to 45 Nm, verify runout is ≤ 0.05 mm."
+  },
+  {
+    "question": "What tools are needed for changing the CNC tool?",
+    "ground_truth": "lockout_kit, hex_key, cloth, torque_wrench, dial_indicator"
+  },
+  {
+    "question": "What procedures does Press-03 have?",
+    "ground_truth": "Calibrate Press, Replace Hydraulic Hose, Safety Check All Machines"
+  },
+  {
+    "question": "What parts are used in press calibration?",
+    "ground_truth": "pressure_gauge, adapter"
+  },
+  {
+    "question": "Which procedures use the torque_wrench?",
+    "ground_truth": "Change CNC Tool, Replace Hydraulic Hose"
+  },
+  {
+    "question": "What's the torque spec for the tool holder installation?",
+    "ground_truth": "45 Nm"
+  },
+  {
+    "question": "What is the acceptable runout for the tool holder?",
+    "ground_truth": "0.05 mm or less"
+  },
+  {
+    "question": "What tools are needed for the safety check?",
+    "ground_truth": "lockout_kit (implied), hex_key, wrench"
+  },
+  {
+    "question": "What's the reference pressure for press calibration?",
+    "ground_truth": "10 bar"
+  },
+  {
+    "question": "What pressure should the press gauge read at zero?",
+    "ground_truth": "0 bar"
+  },
+  {
+    "question": "How many steps are in the Replace Hydraulic Hose procedure?",
+    "ground_truth": "4 steps"
+  },
+  {
+    "question": "What tools are used to install the new hydraulic hose?",
+    "ground_truth": "torque_wrench"
+  },
+  {
+    "question": "What machine is used for the CNC tool change?",
+    "ground_truth": "CNC-01"
+  },
+  {
+    "question": "What's the first step of any procedure?",
+    "ground_truth": "Lockout the machine and apply tag (for most procedures)"
+  },
+  {
+    "question": "What's the dial indicator used for in the CNC tool change?",
+    "ground_truth": "Verifying runout of the installed tool holder"
+  },
+  {
+    "question": "What tool is used to clean the spindle?",
+    "ground_truth": "lint-free cloth"
+  },
+  {
+    "question": "What's the last step of the press calibration?",
+    "ground_truth": "Verify gauge reading at 10 bar"
+  },
+  {
+    "question": "What procedure do I follow to check emergency stops?",
+    "ground_truth": "Safety Check All Machines"
+  },
+  {
+    "question": "How do I bake a cake?",
+    "ground_truth": "This is not in the knowledge base."
+  }
+]

@@ -1,0 +1,15 @@
+# Secrets — never push
+.env
+*.env
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data
+data/private/
+.DS_Store
